@@ -339,8 +339,12 @@ a:focus-visible {
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-md);
   font-size: 13px;
-  pointer-events: auto;
+  pointer-events: none;
   animation: slideUp 180ms ease-out;
+}
+
+.toast button {
+  pointer-events: auto;
 }
 
 .toast.success {
