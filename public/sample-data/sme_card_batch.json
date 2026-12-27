@@ -1,0 +1,50 @@
+[
+  {
+    "txn_date": "2026-12-26",
+    "vendor": "Vercel Pro Hosting",
+    "memo": "Monthly web platform deployment",
+    "amt": "-1680.00",
+    "channel": "CARD",
+    "gst_applicable": "true"
+  },
+  {
+    "txn_date": "2026-12-23",
+    "vendor": "Sahyadri Diagnostics Pune",
+    "memo": "Annual team health checkup",
+    "amt": "-5600.00",
+    "channel": "UPI",
+    "gst_applicable": "false"
+  },
+  {
+    "txn_date": "2026-12-20",
+    "vendor": "Deccan Analytics Client",
+    "memo": "Milestone 3 invoice settlement",
+    "amt": "92000.00",
+    "channel": "NEFT",
+    "gst_applicable": "true"
+  },
+  {
+    "txn_date": "2026-12-18",
+    "vendor": "Figma Organization",
+    "memo": "Design seat renewal",
+    "amt": "-3950.00",
+    "channel": "CARD",
+    "gst_applicable": "true"
+  },
+  {
+    "txn_date": "2026-12-15",
+    "vendor": "IndiGo Airlines",
+    "memo": "PNQ-BLR client sprint travel",
+    "amt": "-6840.00",
+    "channel": "CARD",
+    "gst_applicable": "true"
+  },
+  {
+    "txn_date": "2026-12-11",
+    "vendor": "Corrupted JSON Entry",
+    "memo": "Negative test row missing amount",
+    "amt": "NaN",
+    "channel": "BANK",
+    "gst_applicable": "false"
+  }
+]
