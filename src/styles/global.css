@@ -318,12 +318,12 @@ a:focus-visible {
 .toast-stack {
   position: fixed;
   left: 50%;
-  bottom: 18px;
+  top: 10px;
   transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   z-index: 90;
   max-width: min(460px, calc(100vw - 32px));
   pointer-events: none;

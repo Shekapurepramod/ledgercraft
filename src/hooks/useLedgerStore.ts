@@ -61,10 +61,10 @@ export function useLedgerStore() {
 
   const notify = useCallback((message: string, tone: ToastItem['tone'] = 'info') => {
     const id = `t_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
-    setToasts((prev) => [...prev.slice(-3), { id, message, tone }]);
+    setToasts([{ id, message, tone }]);
     window.setTimeout(() => {
       setToasts((prev) => prev.filter((item) => item.id !== id));
-    }, 3800);
+    }, 3400);
   }, []);
 
   const dismissToast = useCallback((id: string) => {
