@@ -1,0 +1,943 @@
+{
+  "tool": "Selenium",
+  "target_url": "https://shekapurepramod.github.io/ledgercraft/",
+  "executed_at": "2026-12-27T06:08:22.504862+00:00",
+  "iterations": 10,
+  "total_duration_sec": 119.87,
+  "total_cases": 120,
+  "total_passed": 120,
+  "total_failed": 0,
+  "pass_rate_pct": 100.0,
+  "runs": [
+    {
+      "iteration": 1,
+      "duration_ms": 12792.6,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1485.6,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 82.7,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1261.1,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1878.1,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 780.3,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.3ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 726.0,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 964.4,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 711.6,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 582.5,
+          "detail": "Chain verified (0.6ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 719.8,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1400.3,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 1248.2,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "duration_ms": 12096.0,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1108.9,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 84.1,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1331.7,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1807.0,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 718.9,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.1ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 704.4,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 901.9,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 710.1,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 586.4,
+          "detail": "Chain verified (0.4ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 675.5,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1388.1,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 1275.7,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "duration_ms": 11887.9,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1078.0,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 83.8,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1383.4,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1873.8,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 755.8,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (4.4ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 732.2,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 910.8,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 666.9,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 634.7,
+          "detail": "Chain verified (0.5ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 732.7,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1425.3,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 720.5,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 4,
+      "duration_ms": 11767.5,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1064.4,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 78.8,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1288.7,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1895.8,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 791.4,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.1ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 706.6,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 922.7,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 757.0,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 610.2,
+          "detail": "Chain verified (0.4ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 710.5,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1401.8,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 649.4,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 5,
+      "duration_ms": 11660.6,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1033.4,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 96.0,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1274.7,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1892.7,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 776.3,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.1ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 798.1,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 901.2,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 698.7,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 580.4,
+          "detail": "Chain verified (0.5ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 742.1,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1382.1,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 669.2,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 6,
+      "duration_ms": 12415.3,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1080.5,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 80.8,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1259.6,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1831.0,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 765.8,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.4ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 738.0,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 964.3,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 722.9,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 619.8,
+          "detail": "Chain verified (0.5ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 717.5,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1388.2,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 1357.1,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 7,
+      "duration_ms": 11691.8,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1005.0,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 84.4,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1279.5,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1844.8,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 762.1,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.7ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 721.4,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 893.0,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 734.4,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 574.0,
+          "detail": "Chain verified (0.5ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 716.1,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1421.3,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 741.7,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 8,
+      "duration_ms": 11587.7,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 986.9,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 80.6,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1247.6,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1789.9,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 767.5,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.5ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 687.8,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 861.5,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 733.8,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 586.6,
+          "detail": "Chain verified (0.6ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 761.1,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1438.1,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 724.0,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 9,
+      "duration_ms": 12219.3,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1068.1,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 101.2,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1295.5,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1901.4,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 780.2,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.1ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 731.4,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 918.0,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 681.0,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 570.9,
+          "detail": "Chain verified (0.3ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 727.0,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1375.6,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 1249.2,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    },
+    {
+      "iteration": 10,
+      "duration_ms": 11747.9,
+      "passed": 12,
+      "failed": 0,
+      "console_errors": [],
+      "cases": [
+        {
+          "id": "TC-01",
+          "name": "TC-01: Boot, SEO Metadata & IndexedDB Seed",
+          "status": "PASS",
+          "duration_ms": 1039.6,
+          "detail": "Seeded 87 rows in IndexedDB; CSP & meta verified"
+        },
+        {
+          "id": "TC-02",
+          "name": "TC-02: Overview KPIs, Chart & Anomalies",
+          "status": "PASS",
+          "duration_ms": 90.5,
+          "detail": "4 KPIs, 12 chart bars, 3 anomaly alerts"
+        },
+        {
+          "id": "TC-03",
+          "name": "TC-03: Transactions Search & Filtering",
+          "status": "PASS",
+          "duration_ms": 1276.0,
+          "detail": "Search AWS (6 rows) & income filter (12 records) OK"
+        },
+        {
+          "id": "TC-04",
+          "name": "TC-04: Transactions CRUD (Create/Edit/Delete)",
+          "status": "PASS",
+          "duration_ms": 1969.7,
+          "detail": "Create (87\u219288), Edit (2,345.00), Delete (88\u219287) OK"
+        },
+        {
+          "id": "TC-05",
+          "name": "TC-05: ETL CSV 4-Stage Pipeline & Dedupe",
+          "status": "PASS",
+          "duration_ms": 780.6,
+          "detail": "CSV ETL: 16 loaded, 1 dup, 2 errors (3.2ms)"
+        },
+        {
+          "id": "TC-06",
+          "name": "TC-06: ETL JSON Pipeline & NaN Quarantine",
+          "status": "PASS",
+          "duration_ms": 685.2,
+          "detail": "JSON ETL: 5 loaded, 1 NaN error quarantined (108 total)"
+        },
+        {
+          "id": "TC-07",
+          "name": "TC-07: Budgets Edit, Forecast & Recurring",
+          "status": "PASS",
+          "duration_ms": 865.5,
+          "detail": "Forecast curve OK; inline budget edit saved; 11 recurring rows"
+        },
+        {
+          "id": "TC-08",
+          "name": "TC-08: RBAC Role Enforcement (3 Roles)",
+          "status": "PASS",
+          "duration_ms": 731.8,
+          "detail": "RBAC enforced across Admin, Accountant & Auditor"
+        },
+        {
+          "id": "TC-09",
+          "name": "TC-09: SHA-256 Chain Verify & Tamper Alert",
+          "status": "PASS",
+          "duration_ms": 598.0,
+          "detail": "Chain verified (0.4ms) & tamper simulation caught"
+        },
+        {
+          "id": "TC-10",
+          "name": "TC-10: SPPU Documentation Hub (4 Tabs)",
+          "status": "PASS",
+          "duration_ms": 747.9,
+          "detail": "All 4 SPPU IPW681FP documentation tabs verified"
+        },
+        {
+          "id": "TC-11",
+          "name": "TC-11: Mobile 390px Drawer & Overflow",
+          "status": "PASS",
+          "duration_ms": 1427.1,
+          "detail": "Mobile drawer OK & zero horizontal overflow at 390px"
+        },
+        {
+          "id": "TC-12",
+          "name": "TC-12: Hash Reload, Reset & Zero Errors",
+          "status": "PASS",
+          "duration_ms": 653.3,
+          "detail": "Hash route survived reload; reset back to 87 rows; 0 SEVERE logs"
+        }
+      ]
+    }
+  ]
+}
