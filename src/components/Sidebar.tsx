@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import {
   ArrowLeftRight,
   BookOpen,
@@ -55,7 +56,7 @@ export function Sidebar({
       <aside className={`sidebar ${mobileOpen ? 'open' : ''}`} aria-label="Primary navigation">
         <div className="brand-row">
           <div className="brand-mark" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
               <path d="M5 4h4.5v11.5H19V20H5V4z" fill="currentColor" />
               <circle cx="17" cy="7.5" r="3" fill="#5eead4" />
             </svg>
@@ -78,28 +79,39 @@ export function Sidebar({
 
         <div className="nav-section-label">Workspace</div>
         <ul className="nav-list">
-          {NAV_ITEMS.map(({ id, label, icon: Icon }) => (
-            <li key={id}>
-              <button
-                id={`nav-${id}`}
-                type="button"
-                className={`nav-item ${activeRoute === id ? 'active' : ''}`}
-                aria-current={activeRoute === id ? 'page' : undefined}
-                onClick={() => {
-                  onNavigate(id);
-                  onCloseMobile();
-                }}
-              >
-                <Icon size={17} strokeWidth={1.9} />
-                <span>{label}</span>
-                {id === 'overview' && anomalyCount > 0 && (
-                  <span className="nav-badge" title={`${anomalyCount} anomaly alert(s)`}>
-                    {anomalyCount}
-                  </span>
-                )}
-              </button>
-            </li>
-          ))}
+          {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
+            const active = activeRoute === id;
+            return (
+              <li key={id}>
+                <button
+                  id={`nav-${id}`}
+                  type="button"
+                  className={`nav-item ${active ? 'active' : ''}`}
+                  aria-current={active ? 'page' : undefined}
+                  onClick={() => {
+                    onNavigate(id);
+                    onCloseMobile();
+                  }}
+                >
+                  {active && (
+                    <motion.span
+                      layoutId="sidebar-active-pill"
+                      className="nav-active-pill"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                      aria-hidden="true"
+                    />
+                  )}
+                  <Icon size={17} strokeWidth={1.9} />
+                  <span>{label}</span>
+                  {id === 'overview' && anomalyCount > 0 && (
+                    <span className="nav-badge" title={`${anomalyCount} anomaly alert(s)`}>
+                      {anomalyCount}
+                    </span>
+                  )}
+                </button>
+              </li>
+            );
+          })}
         </ul>
 
         <div className="sidebar-footer">

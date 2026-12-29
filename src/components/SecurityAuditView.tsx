@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   Upload
 } from 'lucide-react';
+import { TiltCard } from './motion/TiltCard';
 import {
   decryptVault,
   encryptVault,
@@ -189,31 +190,39 @@ export function SecurityAuditView({
 
       {/* Diagnostics Strip */}
       <section className="grid-kpi" aria-label="Performance and storage diagnostics">
-        <div className="kpi-card">
-          <div className="kpi-top">
-            <span>Storage Backend</span>
-            <Cpu size={15} color="#0f766e" />
+        <TiltCard>
+          <div className="kpi-card">
+            <div className="kpi-top">
+              <span>Storage Backend</span>
+              <Cpu size={15} color="#0f766e" />
+            </div>
+            <div className="kpi-value" style={{ fontSize: 22 }}>{perf.dbBackend}</div>
+            <div className="kpi-meta">{(perf.estimatedStorageBytes / 1024).toFixed(1)} KB payload</div>
           </div>
-          <div className="kpi-value" style={{ fontSize: 22 }}>{perf.dbBackend}</div>
-          <div className="kpi-meta">{(perf.estimatedStorageBytes / 1024).toFixed(1)} KB payload</div>
-        </div>
-        <div className="kpi-card">
-          <div className="kpi-top"><span>Initial DB Query</span></div>
-          <div className="kpi-value mono" style={{ fontSize: 22 }}>{perf.lastQueryMs}ms</div>
-          <div className="kpi-meta">{perf.recordCount} ledger documents</div>
-        </div>
-        <div className="kpi-card">
-          <div className="kpi-top"><span>Last ETL Latency</span></div>
-          <div className="kpi-value mono" style={{ fontSize: 22 }}>{perf.lastEtlMs}ms</div>
-          <div className="kpi-meta">{etlJobs.length} job(s) logged</div>
-        </div>
-        <div className="kpi-card">
-          <div className="kpi-top"><span>SHA-256 Verify Time</span></div>
-          <div className="kpi-value mono" style={{ fontSize: 22 }}>
-            {perf.lastHashVerifyMs ? `${perf.lastHashVerifyMs}ms` : '—'}
+        </TiltCard>
+        <TiltCard>
+          <div className="kpi-card">
+            <div className="kpi-top"><span>Initial DB Query</span></div>
+            <div className="kpi-value mono" style={{ fontSize: 22 }}>{perf.lastQueryMs}ms</div>
+            <div className="kpi-meta">{perf.recordCount} ledger documents</div>
           </div>
-          <div className="kpi-meta">{perf.auditCount} chained audit blocks</div>
-        </div>
+        </TiltCard>
+        <TiltCard>
+          <div className="kpi-card">
+            <div className="kpi-top"><span>Last ETL Latency</span></div>
+            <div className="kpi-value mono" style={{ fontSize: 22 }}>{perf.lastEtlMs}ms</div>
+            <div className="kpi-meta">{etlJobs.length} job(s) logged</div>
+          </div>
+        </TiltCard>
+        <TiltCard>
+          <div className="kpi-card">
+            <div className="kpi-top"><span>SHA-256 Verify Time</span></div>
+            <div className="kpi-value mono" style={{ fontSize: 22 }}>
+              {perf.lastHashVerifyMs ? `${perf.lastHashVerifyMs}ms` : '—'}
+            </div>
+            <div className="kpi-meta">{perf.auditCount} chained audit blocks</div>
+          </div>
+        </TiltCard>
       </section>
 
       {chainResult && (

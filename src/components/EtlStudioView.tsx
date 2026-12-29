@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { formatINR } from '../engine/analytics';
 import { SAMPLE_SME_JSON, SAMPLE_UPI_CSV } from '../db/sampleFixtures';
+import { TiltCard } from './motion/TiltCard';
 import {
   autoMapColumns,
   detectDataset,
@@ -437,26 +438,34 @@ export function EtlStudioView({
       {step === 3 && preview && (
         <div className="stack-md">
           <div className="grid-kpi" style={{ marginBottom: 0 }}>
-            <div className="kpi-card">
-              <div className="kpi-top"><span>Ready to Load</span></div>
-              <div className="kpi-value" style={{ color: 'var(--success)' }}>{preview.validCount}</div>
-              <div className="kpi-meta">Unique &amp; schema-valid</div>
-            </div>
-            <div className="kpi-card">
-              <div className="kpi-top"><span>Duplicates Skipped</span></div>
-              <div className="kpi-value" style={{ color: 'var(--warning)' }}>{preview.duplicateCount}</div>
-              <div className="kpi-meta">SHA-256 fingerprint match</div>
-            </div>
-            <div className="kpi-card">
-              <div className="kpi-top"><span>Quarantined Errors</span></div>
-              <div className="kpi-value" style={{ color: 'var(--danger)' }}>{preview.errorCount}</div>
-              <div className="kpi-meta">Rejected safely</div>
-            </div>
-            <div className="kpi-card">
-              <div className="kpi-top"><span>Pipeline Speed</span></div>
-              <div className="kpi-value mono">{preview.durationMs}ms</div>
-              <div className="kpi-meta">{preview.throughputRowsPerSec.toLocaleString()} rows/sec</div>
-            </div>
+            <TiltCard>
+              <div className="kpi-card">
+                <div className="kpi-top"><span>Ready to Load</span></div>
+                <div className="kpi-value" style={{ color: 'var(--success)' }}>{preview.validCount}</div>
+                <div className="kpi-meta">Unique &amp; schema-valid</div>
+              </div>
+            </TiltCard>
+            <TiltCard>
+              <div className="kpi-card">
+                <div className="kpi-top"><span>Duplicates Skipped</span></div>
+                <div className="kpi-value" style={{ color: 'var(--warning)' }}>{preview.duplicateCount}</div>
+                <div className="kpi-meta">SHA-256 fingerprint match</div>
+              </div>
+            </TiltCard>
+            <TiltCard>
+              <div className="kpi-card">
+                <div className="kpi-top"><span>Quarantined Errors</span></div>
+                <div className="kpi-value" style={{ color: 'var(--danger)' }}>{preview.errorCount}</div>
+                <div className="kpi-meta">Rejected safely</div>
+              </div>
+            </TiltCard>
+            <TiltCard>
+              <div className="kpi-card">
+                <div className="kpi-top"><span>Pipeline Speed</span></div>
+                <div className="kpi-value mono">{preview.durationMs}ms</div>
+                <div className="kpi-meta">{preview.throughputRowsPerSec.toLocaleString()} rows/sec</div>
+              </div>
+            </TiltCard>
           </div>
 
           <section className="card">

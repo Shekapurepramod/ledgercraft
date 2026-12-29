@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import { useState } from 'react';
 import { CheckCircle2, FileCode2, Layers, Shield, TestTube2 } from 'lucide-react';
 
@@ -34,6 +35,13 @@ export function DocsReportView() {
             onClick={() => setTab(item.id as DocTab)}
           >
             {item.label}
+            {tab === item.id && (
+              <motion.span
+                layoutId="docs-tab-underline"
+                className="tab-underline"
+                transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+              />
+            )}
           </button>
         ))}
       </div>

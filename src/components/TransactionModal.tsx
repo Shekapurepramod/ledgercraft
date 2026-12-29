@@ -1,3 +1,4 @@
+import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { Sparkles, X } from 'lucide-react';
 import { ALL_CATEGORIES, classifyTransaction } from '../engine/categorizer';
@@ -53,8 +54,6 @@ export function TransactionModal({ open, editing, onClose, onSubmit }: Transacti
     }
   }, [open, editing]);
 
-  if (!open) return null;
-
   const handleAutoCategorize = () => {
     const res = classifyTransaction(`${merchant} ${description}`, type);
     setCategory(res.category);
@@ -95,8 +94,25 @@ export function TransactionModal({ open, editing, onClose, onSubmit }: Transacti
   };
 
   return (
-    <div className="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="txn-modal-title">
-      <div className="modal">
+    <AnimatePresence>
+      {open && (
+        <motion.div
+          className="modal-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="txn-modal-title"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.18 }}
+        >
+          <motion.div
+            className="modal"
+            initial={{ opacity: 0, y: 18, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 12, scale: 0.97 }}
+            transition={{ type: 'spring', stiffness: 360, damping: 28 }}
+          >
         <div className="modal-header">
           <h2 id="txn-modal-title" className="modal-title">
             {editing ? 'Edit Transaction' : 'Record New Transaction'}
@@ -266,7 +282,9 @@ export function TransactionModal({ open, editing, onClose, onSubmit }: Transacti
             </button>
           </div>
         </form>
-      </div>
-    </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }
