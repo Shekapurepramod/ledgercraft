@@ -1013,7 +1013,15 @@
     border-radius: var(--radius-md);
   }
   .hero-canvas-wrap {
-    height: 180px;
+    height: 204px;
+    padding-bottom: 18px;
+  }
+  .sculpture-caption {
+    bottom: 2px;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
   }
   .grid-kpi,
   .grid-2,

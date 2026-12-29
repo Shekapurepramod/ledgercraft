@@ -154,8 +154,7 @@ def execute_iteration(browser, iteration: int):
     def tc07_budgets_forecast_recurring():
         page.locator("#nav-budgets").click()
         expect(page.get_by_role("heading", name="Budgets & Cashflow Forecast")).to_be_visible()
-        area = page.locator(".recharts-area-curve").count()
-        assert area >= 1, "Forecast area chart curve missing"
+        expect(page.locator(".recharts-area-curve").first).to_be_visible()
         edit_btn = page.get_by_role("button", name="Edit").first
         edit_btn.click()
         limit_input = page.get_by_label("Monthly budget limit")

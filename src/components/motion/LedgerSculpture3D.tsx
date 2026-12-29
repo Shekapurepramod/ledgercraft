@@ -210,6 +210,7 @@ export default function LedgerSculpture3D() {
       const w = container.clientWidth || 360;
       const h = container.clientHeight || 248;
       camera.aspect = w / h;
+      camera.position.z = w < 380 ? 7.4 : 6.2;
       camera.updateProjectionMatrix();
       renderer.setSize(w, h, false);
     };
